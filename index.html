@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Nabiha Mahfooz</title>
+<meta name="description" content="Nabiha Mahfooz, étudiante en Master 2 Business Intelligence et Big Data, recherche un stage de 6 mois en data à partir du 1er mars 2027.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&family=Figtree:wght@400;500;700&display=swap">
+<style>
+:root{--ink:#2c1a4d;--soft:#5a4a78;--lilac:#d8caf6;--pale:#f3eefd;--pink:#f9d3df;--mint:#cdebdc;--white:#fff;--plum:#55309a;--alert:#b3214f;--ok:#17654a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--white);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,52px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:25px}
+p{margin:0;max-width:64ch}a{color:var(--plum);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+.small{font-size:15px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--lilac);padding-top:18px}
+nav{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;margin-bottom:clamp(28px,5vw,60px)}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline}
+nav a:first-child{font:700 20px Gabarito,sans-serif;margin-right:auto}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(28px,5vw,68px);align-items:center}
+.intro{display:grid;gap:20px}
+.stage{font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700}
+.btn.alt{background:#fff;color:var(--ink)}
+.demo{background:#fff;border-radius:24px;padding:clamp(18px,2.6vw,30px);box-shadow:0 22px 0 -8px #bda8ec}
+.demo h2{font-size:25px;margin-bottom:6px}
+fieldset{border:0;padding:0;margin:16px 0 0}legend{padding:0;font-weight:700;margin-bottom:6px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.opts label{position:relative;display:grid;place-items:center;text-align:center;min-height:48px;padding:6px;border-radius:12px;background:var(--pale);cursor:pointer;font-size:15px;line-height:1.2;font-weight:500}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts label:has(:checked){background:var(--plum);color:#fff}.opts label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+#out{margin-top:20px;border-radius:16px;padding:16px 18px;min-height:172px}
+#out.ok{background:var(--mint)}#out.al{background:var(--pink)}
+#out b{font:700 23px Gabarito,sans-serif;display:block}#out.ok b{color:var(--ok)}#out.al b{color:var(--alert)}
+#out ul{margin:6px 0 0;padding-left:20px;font-size:15px;line-height:1.45}
+.demo .small{margin-top:14px}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band"><div class="in">
+<nav aria-label="Navigation"><a href="#accueil">Nabiha Mahfooz</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav>
+<div class="top" id="accueil">
+<div class="intro">
+<h1>Je transforme des données en décisions claires</h1>
+<p>Je suis étudiante en Master 2 Analyse et Business Intelligence, parcours Big Data, à l'Université Sorbonne Paris Nord, après une licence en économie et gestion.</p>
+<p class="stage">Je recherche un stage de 6 mois en data, à partir du 1er mars 2027.</p>
+<div class="btns"><a class="btn" href="#projets">Voir mes projets</a><a class="btn alt" href="#contact">Me contacter</a></div>
+</div>
+<div class="demo">
+<h2>Ce paiement est-il suspect ?</h2>
+<p class="small">Camille est étudiante à Paris et fait surtout de petits achats. Composez un paiement à son nom.</p>
+<form id="f">
+<fieldset><legend>Montant</legend><div class="opts"><label><input type="radio" name="m" value="0" id="m0">2 €</label><label><input type="radio" name="m" value="1" id="m1" checked>45 €</label><label><input type="radio" name="m" value="2" id="m2">1 500 €</label></div></fieldset>
+<fieldset><legend>Heure</legend><div class="opts"><label><input type="radio" name="h" value="0" id="h0">14 h</label><label><input type="radio" name="h" value="1" id="h1">20 h</label><label><input type="radio" name="h" value="2" id="h2" checked>3 h du matin</label></div></fieldset>
+<fieldset><legend>Lieu</legend><div class="opts"><label><input type="radio" name="l" value="0" id="l0" checked>Paris</label><label><input type="radio" name="l" value="1" id="l1">Lyon</label><label><input type="radio" name="l" value="2" id="l2">Montréal</label></div></fieldset>
+</form>
+<div id="out" class="al" aria-live="polite"><b>Alerte, score 0,7 sur 1</b><ul><li>Heure inhabituelle pour Camille</li><li>Montant très éloigné de ses habitudes</li></ul></div>
+<p class="small">Verdicts identiques à ceux du vrai programme, sur une cliente fictive. Projet d'équipe, présenté plus bas.</p>
+</div>
+</div></div></header>
+
+<style>
+.projets{display:grid;gap:clamp(48px,7vw,88px)}
+.p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.p>div:first-child{display:grid;gap:14px}
+.p dl{margin:0;display:grid;gap:10px}.p dt{font-weight:700}.p dd{margin:0}
+.fig{border-radius:24px;padding:clamp(20px,3vw,34px)}
+.fig h4{margin:0 0 16px;font:700 20px/1.2 Gabarito,sans-serif}
+.bar{display:grid;gap:4px;margin-bottom:14px}.bar span{display:flex;justify-content:space-between;gap:12px;font-size:16px}
+.bar i{display:block;height:22px;border-radius:7px;background:var(--plum)}.bar.f i{background:var(--alert)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{background:#fff;border-radius:14px;padding:12px 16px;line-height:1.4}.steps b{display:block}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:820px){.p{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="band" id="projets"><div class="in projets">
+<h2>Quatre projets, expliqués simplement</h2>
+
+<article class="p"><div>
+<h3>Repérer les paiements suspects</h3>
+<p>Une banque ne peut pas vérifier chaque paiement à la main. Ce programme compare chaque achat aux habitudes du client, signale les cas anormaux et explique pourquoi.</p>
+<dl><div><dt>Mon rôle, dans une équipe de 3</dt><dd>La liste des types de fraude, le programme principal, l'évaluation des résultats, les rapports et le menu de démonstration.</dd></div>
+<div><dt>Outils</dt><dd>Python, scikit-learn, pytest</dd></div></dl>
+<p><a href="https://github.com/faloworld1/detecteur-fraude-clean-code">Voir le code sur GitHub</a></p>
+</div><div class="fig" style="background:var(--pale)">
+<h4>Le machine learning trouve plus de fraudes, mais crée plus de fausses alertes</h4>
+<div class="bar"><span>Fraudes trouvées, règles seules <b>82 sur 200</b></span><i style="width:41%"></i></div>
+<div class="bar"><span>Fraudes trouvées, avec machine learning <b>104 sur 200</b></span><i style="width:52%"></i></div>
+<div class="bar f"><span>Fausses alertes, règles seules <b>19</b></span><i style="width:9.5%"></i></div>
+<div class="bar f"><span>Fausses alertes, avec machine learning <b>43</b></span><i style="width:21.5%"></i></div>
+<p class="small">Mesures de l'équipe sur 10 fichiers de paiements simulés.</p>
+</div></article>
+
+<article class="p"><div>
+<h3>Surveiller la tension artérielle en temps réel</h3>
+<p>Dans un service de soins, une valeur anormale doit se voir tout de suite. Ce système lit les mesures en continu, trie celles qui sortent des seuils et les affiche sur un tableau de bord.</p>
+<dl><div><dt>Cadre</dt><dd>Projet en binôme avec Awatif Bechir Youssouf, réalisé ensemble de bout en bout, sur des données simulées.</dd></div>
+<div><dt>Outils</dt><dd>Kafka, Python, Elasticsearch, Kibana, Docker</dd></div></dl>
+<p><a href="https://github.com/awatifbechir14-blip/Projet-DataScience-">Voir le code sur GitHub</a></p>
+</div><div class="fig" style="background:var(--mint)">
+<h4>Le trajet d'une mesure</h4>
+<ol class="steps"><li><b>Une mesure arrive</b>Par exemple 158 / 95, transmise par Kafka</li><li><b>Python la compare aux seuils</b>Normale entre 90 et 140, et entre 60 et 90</li>
+<li style="background:none;padding:0"><div class="two"><div style="background:#fff;border-radius:14px;padding:12px 16px"><b>Normale</b>Archivée</div><div style="background:var(--pink);border-radius:14px;padding:12px 16px"><b>Anormale</b>Envoyée à Elasticsearch</div></div></li>
+<li><b>Kibana l'affiche</b>Évolution, types d'anomalies et cas critiques</li></ol>
+</div></article>
+
+<article class="p"><div>
+<h3>Comprendre les clients d'une entreprise</h3>
+<p>À partir de la base de ventes ClassicModels, une entreprise fictive, nous avons étudié les ventes, les stocks et la fidélité des clients pour savoir sur qui concentrer les efforts.</p>
+<dl><div><dt>Cadre</dt><dd>Projet en binôme avec Awatif Bechir Youssouf, réalisé ensemble de bout en bout. Le code est privé.</dd></div>
+<div><dt>Outils</dt><dd>MySQL, Python, pandas, Matplotlib, Seaborn</dd></div></dl>
+</div><div class="fig" style="background:var(--pink)">
+<h4>Quatre groupes de clients, selon leurs commandes</h4>
+<ul class="two steps"><li><b>VIP</b>Ils commandent souvent et beaucoup</li><li><b>Réguliers</b>Ils restent actifs</li><li><b>À risque</b>Pas de commande depuis longtemps</li><li><b>Perdus</b>Plus d'un an d'absence et peu d'achats</li></ul>
+<p class="small" style="margin-top:14px;color:var(--ink)">Méthode RFM : date du dernier achat, fréquence et montant total.</p>
+</div></article>
+
+<article class="p"><div>
+<h3>Traduire des textes et mesurer la qualité</h3>
+<p>Une traduction automatique n'est utile que si l'on sait à quel point elle est fiable. Ce programme traduit un fichier entier, puis le compare à une traduction de référence.</p>
+<dl><div><dt>Outils</dt><dd>Python, Hugging Face Transformers, pandas</dd></div></dl>
+<p><a href="https://github.com/Nabiha7/mon_projet_ml">Voir le code sur GitHub</a></p>
+</div><div class="fig" style="background:var(--lilac)">
+<h4>Trois étapes automatiques</h4>
+<ol class="steps"><li><b>Charger</b>Un fichier CSV ou JSON</li><li><b>Traduire</b>Avec un modèle déjà entraîné</li><li><b>Noter</b>Deux scores de qualité : BLEU et chrF</li></ol>
+</div></article>
+</div></section>
+
+<style>
+.par{background:var(--pale)}.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);margin-top:32px}
+.cols h3{margin-bottom:18px}.it{padding-bottom:22px}.it b{display:block;font-size:18px}
+.sk{margin:0;display:grid;gap:14px}.sk dt{font-weight:700}.sk dd{margin:0}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band par" id="parcours"><div class="in">
+<h2>Un profil entre économie et données</h2>
+<div class="cols"><div>
+<h3>Expériences</h3>
+<div class="it"><b>Assistante étude de marché et data, Wings shop</b><span class="small">Juin à juillet 2026, à distance (Laval, Canada)</span><p>Analyse du marché du fast-food spécialisé dans le poulet, pour aider la direction à décider de l'ouverture d'une franchise. Participation au marketing digital du lancement.</p></div>
+<div class="it"><b>Assistante franchiseur, F&amp;B Development</b><span class="small">Juin à août 2025, Montréal, Canada</span><p>Participation aux réunions avec les investisseurs et partenaires pour l'implantation d'une chaîne britannique de desserts.</p></div>
+<h3 style="margin-top:12px">Formation</h3>
+<div class="it"><b>Master Analyse et Business Intelligence, parcours Big Data</b><span class="small">Depuis 2025, Université Sorbonne Paris Nord. Master 2 en cours.</span></div>
+<div class="it"><b>Licence Économie et gestion</b><span class="small">2025, Université Sorbonne Paris Nord</span></div>
+</div><div>
+<h3>Compétences</h3>
+<dl class="sk"><div><dt>Analyser</dt><dd>Python (pandas), SQL, R, Excel</dd></div><div><dt>Modéliser</dt><dd>Régression linéaire, ACP, économétrie</dd></div><div><dt>Visualiser</dt><dd>Power BI, Matplotlib, Seaborn, Kibana</dd></div><div><dt>Traiter des flux de données</dt><dd>Kafka, Elasticsearch, Docker</dd></div><div><dt>Langues</dt><dd>Français (langue maternelle), ourdou (bilingue), anglais (B2), espagnol (A2)</dd></div></dl>
+</div></div></div></section>
+</main>
+
+<style>
+.ct{background:var(--ink);color:#fff}.ct .in{display:grid;gap:20px}.ct a{color:#fff}.ct .mail{font:700 clamp(20px,4.6vw,38px) Gabarito,sans-serif;overflow-wrap:anywhere}.ct ul{display:flex;flex-wrap:wrap;gap:8px 26px;list-style:none;margin:0;padding:0}.ct li a{display:inline-block;padding:10px 0}
+</style>
+<footer class="band ct" id="contact"><div class="in">
+<h2>Vous cherchez une stagiaire en data ?</h2>
+<p>Je suis disponible 6 mois à partir du 1er mars 2027.</p>
+<a class="mail" href="mailto:mahfooznabiha@gmail.com">mahfooznabiha@gmail.com</a>
+<ul><li><a href="https://www.linkedin.com/in/nabiha-m-719655384">LinkedIn</a></li><li><a href="https://github.com/Nabiha7">GitHub</a></li></ul>
+</div></footer>
+
+<script>
+{
+  // Mêmes règles et mêmes poids que la version 3 du détecteur, vérifiés sur les 27 combinaisons
+  const f=document.getElementById('f'),out=document.getElementById('out');
+  const draw=()=>{
+    const v=n=>+f.elements[n].value,m=v('m'),h=v('h'),l=v('l');
+    const r=[[m===2,5,'Montant au-dessus de la limite de 1 000 €'],[h===2,3,'Heure inhabituelle pour Camille'],[l===2,4,'Pays où elle n\'a jamais payé'],[m>0,4,'Montant très éloigné de ses habitudes'],[m===2||l===2,3,'Combinaison inhabituelle selon le modèle']].filter(x=>x[0]);
+    const s=Math.min(10,r.reduce((a,x)=>a+x[1],0)),al=s>=5,sc=String(s/10).replace('.',',');
+    out.className=al?'al':'ok';
+    out.innerHTML=`<b>${al?'Alerte':"Pas d'alerte"}, score ${sc} sur 1</b>`+(r.length?`<ul>${r.map(x=>`<li>${x[2]}</li>`).join('')}</ul>`:'<ul><li>Ce paiement ressemble à ses habitudes</li></ul>')+(al||!r.length?'':'<p class="small" style="color:inherit;margin-top:6px">Un seul indice ne suffit pas : l\'alerte se déclenche à partir de 0,5.</p>');
+  };
+  f.addEventListener('change',draw);draw();
+}
+</script>
+</body>
+</html>
